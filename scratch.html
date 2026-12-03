@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subscribe and scratch – clearcargo.ae</title>
+  <meta name="description" content="Subscribe with your WhatsApp number and get a clearcargo scratch card. Up to 10% off service charges (max AED 555), free document checks and more. Valid 2 December 2026 to 25 January 2027.">
+  <meta name="theme-color" content="#0B2545">
+  <link rel="canonical" href="https://clearcargo.ae/scratch.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="clearcargo.ae – Subscribe and scratch">
+  <meta property="og:description" content="Subscribe on WhatsApp and scratch your card: one of 55 offers from clearcargo.">
+  <meta property="og:url" content="https://clearcargo.ae/scratch.html">
+  <meta property="og:image" content="https://clearcargo.ae/assets/img/og-image.png">
+  <link rel="preload" href="assets/fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/scratch.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="clearcargo.ae home"><img src="assets/img/logo-horizontal.svg" alt="clearcargo.ae" width="190" height="44"></a>
+      <nav class="nav nav-open-always" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="offers.html">All offers</a>
+        <a class="btn btn-accent nav-cta" href="index.html#quote">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="sc-hero">
+      <div class="wrap sc-grid">
+        <div class="sc-copy">
+          <p class="eyebrow">UAE National Day · 55 days of offers</p>
+          <h1>Subscribe and scratch your card</h1>
+          <p class="lead">Give us your WhatsApp number and get a clearcargo scratch card. Every card hides one of our 55 offers, from free document checks to up to 10% off service charges (maximum AED 555).</p>
+          <ul class="ticks-light">
+            <li>One scratch card per WhatsApp number</li>
+            <li>Valid 2 December 2026 to 25 January 2027</li>
+            <li>Claim your offer on WhatsApp with your card code</li>
+          </ul>
+        </div>
+        <div class="sc-panel">
+          <form id="sub-form" class="sc-form" novalidate>
+            <h2>Get my scratch card</h2>
+            <div class="field"><label for="s-name">Your name *</label><input id="s-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="s-phone">WhatsApp number *</label><input id="s-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+971 5X XXX XXXX" required></div>
+            <label class="consent"><input id="s-consent" type="checkbox" required> <span>I agree to receive offers from Clear Cargo Logistics DWC-LLC on WhatsApp. I can reply STOP at any time. My number is used only to send my card and offers.</span></label>
+            <button class="btn btn-accent" type="submit">Subscribe and get my card</button>
+            <p id="sub-msg" class="msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="card-area" class="section section-sand" hidden>
+      <div class="wrap narrow">
+        <div class="section-head"><h2>Your scratch card</h2><p id="card-hint">Scratch the silver area with your finger or mouse.</p></div>
+        <div class="scratch" id="scratch">
+          <img id="card-img" src="" alt="" width="900" height="675">
+          <canvas id="foil" aria-label="Scratch area" role="img"></canvas>
+        </div>
+        <div id="reveal" class="reveal-box" hidden>
+          <p class="code">Your code: <strong id="card-code"></strong></p>
+          <h3 id="card-head"></h3>
+          <p id="card-offer"></p>
+          <p class="small">Valid 2 Dec 2026 to 25 Jan 2027. Terms apply. Discounts apply to clearcargo service charges only, up to 10% and a maximum of AED 555, excluding government fees and duties. One card per WhatsApp number.</p>
+          <a id="claim" class="btn btn-accent" target="_blank" rel="noopener">Claim on WhatsApp</a>
+          <a class="btn btn-outline" href="offers.html">See all 55 offers</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <img src="assets/img/logo-horizontal-reversed.svg" alt="clearcargo.ae" width="170" height="40">
+      <nav aria-label="Footer"><a href="index.html">Home</a><a href="offers.html">Offers</a><a href="index.html#contact">Contact</a></nav>
+      <p>© 2026 Clear Cargo Logistics DWC-LLC · Dubai World Central, Dubai South Business Hub Freezone, Dubai, UAE. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>window.CARDS = [{"n": 1, "type": "Free", "offer": "Free shipment document check", "head": "National Day gift"}, {"n": 2, "type": "Time", "offer": "Reply to every enquiry within 55 minutes (working hours)", "head": "The 55-minute promise"}, {"n": 3, "type": "Free", "offer": "Clearance quote within 1 hour", "head": "Quote in an hour"}, {"n": 4, "type": "Free", "offer": "Free import document checklist (PDF)", "head": "Your import checklist"}, {"n": 5, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): first clearance file", "head": "Up to 10% off"}, {"n": 6, "type": "Free", "offer": "Free route advice: JAFZA, Airport or DAFZA", "head": "Which port is right for you?"}, {"n": 7, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): refer a business", "head": "Refer and save"}, {"n": 8, "type": "Free", "offer": "Free HS code guidance check", "head": "What is your HS code?"}, {"n": 9, "type": "Free", "offer": "Free pre-arrival document review for JAFZA", "head": "JAFZA ready"}, {"n": 10, "type": "Time", "offer": "Priority slot booking for Al Maktoum Airport cargo", "head": "Airport cargo priority"}, {"n": 11, "type": "Free", "offer": "Free pre-alert check for DAFZA", "head": "DAFZA ready"}, {"n": 12, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): free zone clearance", "head": "Clearance savings"}, {"n": 13, "type": "Free", "offer": "Free cargo-ready checklist", "head": "Ready before it lands"}, {"n": 14, "type": "Time", "offer": "Same-day response for urgent clearance", "head": "Urgent? Call us"}, {"n": 15, "type": "Free", "offer": "Free invoice and packing list review", "head": "Paperwork done right"}, {"n": 16, "type": "Free", "offer": "Free bill of lading or airway bill check", "head": "BL and AWB check"}, {"n": 17, "type": "Free", "offer": "Free certificate of origin guidance", "head": "Certificate guidance"}, {"n": 18, "type": "Free", "offer": "Free guidance on permits your goods need", "head": "Which permits?"}, {"n": 19, "type": "Free", "offer": "Free commercial invoice and packing list templates", "head": "Free template pack"}, {"n": 20, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): documentation bundle", "head": "Documents savings"}, {"n": 21, "type": "Time", "offer": "Document check within 55 minutes", "head": "Checked in 55 minutes"}, {"n": 22, "type": "Time", "offer": "UAE delivery within 8 hours of complete documents", "head": "The 8-hour promise"}, {"n": 23, "type": "Free", "offer": "Free delivery quote within Dubai", "head": "Dubai delivery quote"}, {"n": 24, "type": "Free", "offer": "Live delivery updates on WhatsApp", "head": "Track on WhatsApp"}, {"n": 25, "type": "Free", "offer": "Proof of delivery copy with every job", "head": "Proof of delivery"}, {"n": 26, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): UAE delivery", "head": "Delivery savings"}, {"n": 27, "type": "Free", "offer": "Free route planning for multi-drop deliveries", "head": "Multi-drop made easy"}, {"n": 28, "type": "Time", "offer": "Priority booking for January shipments", "head": "Book January early"}, {"n": 29, "type": "Free", "offer": "Free year-end shipment plan review", "head": "Plan your 2027"}, {"n": 30, "type": "Free", "offer": "Free logistics health check in January", "head": "Thank you for your trust"}, {"n": 31, "type": "Free", "offer": "Free consultation call in the first week of 2027", "head": "Start 2027 right"}, {"n": 32, "type": "Free", "offer": "Free guide for online sellers importing stock", "head": "E-commerce guide"}, {"n": 33, "type": "Free", "offer": "Free first-import walkthrough for start-ups", "head": "Your first import"}, {"n": 34, "type": "Free", "offer": "Free supplier document checklist", "head": "Brief your supplier"}, {"n": 35, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): new free zone companies", "head": "Start-up savings"}, {"n": 36, "type": "Free", "offer": "Free monthly shipment tracker sheet", "head": "Track every shipment"}, {"n": 37, "type": "Free", "offer": "Written cost breakdown before you commit", "head": "Clear costs, no surprises"}, {"n": 38, "type": "Free", "offer": "One point of contact for every shipment", "head": "One contact, one team"}, {"n": 39, "type": "Free", "offer": "WhatsApp support line for existing customers", "head": "Support on WhatsApp"}, {"n": 40, "type": "Free", "offer": "Free cargo insurance guidance", "head": "Protect your cargo"}, {"n": 41, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): your second shipment", "head": "Second file savings"}, {"n": 42, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): loyalty reward, fifth file", "head": "Loyalty savings"}, {"n": 43, "type": "Free", "offer": "Free logistics review for SMEs", "head": "SME logistics review"}, {"n": 44, "type": "Free", "offer": "Free import-export basics guide", "head": "Import-export basics"}, {"n": 45, "type": "Free", "offer": "Free call explaining the customs process", "head": "Customs explained"}, {"n": 46, "type": "Free", "offer": "Custom monthly plan for regular shippers", "head": "Plan for regular shippers"}, {"n": 47, "type": "Free", "offer": "Digital copy of all your shipping documents", "head": "Your digital file"}, {"n": 48, "type": "Free", "offer": "Free local clearance quote for freight forwarders", "head": "Partner offer"}, {"n": 49, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): monthly contracts", "head": "Contract savings"}, {"n": 50, "type": "Time", "offer": "Final days: book your slot now", "head": "Final days, book now"}, {"n": 51, "type": "Free", "offer": "Most popular offers recap", "head": "Best of the 55"}, {"n": 52, "type": "Free", "offer": "55 free consultation slots, first come first served", "head": "55 free slots"}, {"n": 53, "type": "Discount", "offer": "Up to 10% off service charges (max AED 555): last chance", "head": "Last chance to save"}, {"n": 54, "type": "Free", "offer": "Thank you to our customers and followers", "head": "Thank you"}, {"n": 55, "type": "Free", "offer": "Campaign close: ask us about our next offer", "head": "Thank you from clearcargo"}];</script>
+  <script src="assets/js/scratch.js" defer></script>
+</body>
+</html>
