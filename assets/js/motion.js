@@ -1,39 +1,32 @@
-/* clearcargo.ae – homepage movement tied to scrolling */
+/* clearcargo.ae – homepage movement */
 (function () {
   "use strict";
   var bar = document.querySelector(".progress");
-  var scene = document.querySelector(".journey");
-  var rigs = Array.prototype.slice.call(document.querySelectorAll("[data-rig]"));
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
-  // Start and end of each trip, as a share of the free width.
-  var path = { air: [-0.15, 1.05], road: [0, 0.92], sea: [0.9, 0.15] };
-  var current = null, running = false;
+  var rigs = Array.prototype.map.call(document.querySelectorAll("[data-rig]"), function (el) {
+    return { el: el, wheels: el.querySelectorAll(".wheel"), x: null };
+  });
+  var running = false;
 
   function clamp(v) { return Math.min(1, Math.max(0, v)); }
 
-  // 0 when the lanes start to enter the screen, 1 when they are about to leave.
-  function progress() {
-    var r = scene.getBoundingClientRect();
-    return clamp((window.innerHeight - r.top) / (window.innerHeight + r.height));
-  }
-
-  function place(p) {
-    rigs.forEach(function (rig) {
-      var kind = rig.getAttribute("data-rig");
-      var free = rig.parentElement.clientWidth - rig.offsetWidth;
-      var ends = path[kind];
-      var x = free * (ends[0] + (ends[1] - ends[0]) * p);
-      var y = kind === "air" ? 30 - 60 * p : 0;
-      rig.style.transform = "translate3d(" + x.toFixed(1) + "px," + y.toFixed(1) + "px,0)";
-      if (kind === "road") rig.style.setProperty("--spin", (x * 3.4).toFixed(0) + "deg");
-    });
-  }
-
+  // Each vehicle crosses its route while that route crosses the screen.
   function frame() {
-    var target = still.matches ? 0.5 : progress();
-    current = current === null || still.matches ? target : current + (target - current) * 0.12;
-    place(current);
-    if (Math.abs(target - current) > 0.001) requestAnimationFrame(frame);
+    var moving = false;
+    // Read all positions first, then write, to avoid repeated layout work.
+    var next = rigs.map(function (r) {
+      var route = r.el.parentElement;
+      var box = route.getBoundingClientRect();
+      var p = still.matches ? 0.5 : clamp((window.innerHeight - box.top) / (window.innerHeight + box.height));
+      return (route.clientWidth - r.el.offsetWidth) * p;
+    });
+    rigs.forEach(function (r, i) {
+      r.x = r.x === null || still.matches ? next[i] : r.x + (next[i] - r.x) * 0.14;
+      if (Math.abs(next[i] - r.x) > 0.5) moving = true;
+      r.el.style.transform = "translate3d(" + r.x.toFixed(1) + "px,0,0)";
+      for (var w = 0; w < r.wheels.length; w++) r.wheels[w].style.transform = "rotate(" + Math.round(r.x * 5) + "deg)";
+    });
+    if (moving) requestAnimationFrame(frame);
     else running = false;
   }
 
@@ -42,7 +35,15 @@
       var max = document.documentElement.scrollHeight - window.innerHeight;
       bar.style.transform = "scaleX(" + (max > 0 ? clamp(window.scrollY / max) : 0) + ")";
     }
-    if (scene && !running) { running = true; requestAnimationFrame(frame); }
+    if (rigs.length && !running) { running = true; requestAnimationFrame(frame); }
+  }
+
+  // Pause the looping diagram when it is out of view.
+  var hero = document.querySelector(".network");
+  if (hero && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      hero.classList.toggle("offscreen", !entries[0].isIntersecting);
+    }).observe(hero);
   }
 
   window.addEventListener("scroll", update, { passive: true });
