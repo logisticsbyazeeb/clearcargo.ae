@@ -87,6 +87,17 @@
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
 
+  // ---------- Service links preselect the quote form ----------
+  var serviceSelect = document.getElementById("q-service");
+  document.querySelectorAll("[data-service]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      if (serviceSelect) {
+        serviceSelect.value = link.getAttribute("data-service");
+        serviceSelect.removeAttribute("aria-invalid");
+      }
+    });
+  });
+
   // ---------- Helpers ----------
   function say(el, text, kind) {
     if (!el) return;
