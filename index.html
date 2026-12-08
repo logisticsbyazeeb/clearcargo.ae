@@ -52,6 +52,7 @@
   </div>
 
   <header class="site-header">
+    <span class="progress" aria-hidden="true"></span>
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="clearcargo.ae home"><img src="assets/img/logo-horizontal.svg" alt="clearcargo.ae" width="190" height="44"></a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -81,9 +82,9 @@
         </div>
         <svg class="network" viewBox="0 0 520 500" role="img" aria-label="Network diagram: our Dubai South base links to Jebel Ali Free Zone by sea, Al Maktoum International Airport by air and all seven emirates by road. Vizhinjam port in Kerala is planned next.">
           <g class="grid"><circle cx="260" cy="250" r="90"/><circle cx="260" cy="250" r="165"/><circle cx="260" cy="250" r="240"/></g>
-          <path class="lane" d="M260 250 C260 190 190 130 110 112"/><path class="pulse" pathLength="100" d="M260 250 C260 190 190 130 110 112"/>
-          <path class="lane" d="M260 250 C300 180 340 120 410 98"/><path class="pulse" pathLength="100" d="M260 250 C300 180 340 120 410 98"/>
-          <path class="lane" d="M260 250 C190 270 130 320 105 396"/><path class="pulse" pathLength="100" d="M260 250 C190 270 130 320 105 396"/>
+          <path class="lane lane-draw" pathLength="100" d="M260 250 C260 190 190 130 110 112"/><path class="pulse" pathLength="100" d="M260 250 C260 190 190 130 110 112"/>
+          <path class="lane lane-draw" pathLength="100" d="M260 250 C300 180 340 120 410 98"/><path class="pulse" pathLength="100" d="M260 250 C300 180 340 120 410 98"/>
+          <path class="lane lane-draw" pathLength="100" d="M260 250 C190 270 130 320 105 396"/><path class="pulse" pathLength="100" d="M260 250 C190 270 130 320 105 396"/>
           <path class="lane lane-next" d="M260 250 C340 270 390 320 412 396"/>
           <rect x="242" y="232" width="36" height="36" fill="#F28C28"/>
           <text x="260" y="298" text-anchor="middle">Dubai South</text><text class="small" x="260" y="319" text-anchor="middle">Our base</text>
@@ -110,9 +111,31 @@
       </div>
     </section>
 
+    <section class="journey" aria-labelledby="journey-title">
+      <div class="wrap journey-head reveal">
+        <p class="eyebrow">Air · Road · Sea</p>
+        <h2 id="journey-title">Your cargo, in motion from Dubai South</h2>
+      </div>
+
+      <div class="lane-air">
+        <span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span>
+        <p class="wrap lane-label"><b>Air</b> Al Maktoum International Airport</p>
+        <div class="rig rig-plane" data-rig="air"><div class="float"><svg viewBox="0 0 360 130" aria-hidden="true"><path fill="#F28C28" d="M24 14h34l50 52H52z"/><path fill="#fff" stroke="#0B2545" stroke-width="2.5" d="M38 62h250c34 0 60 14 62 23 0 8-22 15-52 15H110C82 100 56 86 38 62z"/><path fill="#0B2545" d="M300 70c14 2 26 7 33 12h-31z"/><path stroke="#0B2545" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 13" d="M104 77h180"/><path fill="#0B2545" d="M150 86h62l-62 40h-30z"/><rect x="170" y="96" width="46" height="18" rx="9" fill="#F28C28"/><path fill="#0B2545" d="M30 68h52l-12 10H26z"/><g transform="translate(50 26) scale(0.12)"><path fill="#fff" d="M207.67 61.15 A104 104 0 1 0 207.67 194.85 L173.96 166.57 A60 60 0 1 1 173.96 89.43 Z"/><path fill="#0B2545" d="M186 104h48v48h-48z"/></g></svg></div></div>
+      </div>
+      <div class="lane-road">
+        <p class="wrap lane-label"><b>Road</b> All seven emirates</p>
+        <div class="rig rig-truck" data-rig="road"><svg viewBox="0 0 360 120" aria-hidden="true"><rect x="6" y="10" width="248" height="76" rx="3" fill="#fff" stroke="#0B2545" stroke-width="2.5"/><path stroke="#DEE2E8" stroke-width="3" d="M30 16v64M54 16v64M206 16v64M230 16v64"/><rect x="7" y="68" width="246" height="9" fill="#F28C28"/><g transform="translate(70 27) scale(0.12)"><path fill="#0B2545" d="M207.67 61.15 A104 104 0 1 0 207.67 194.85 L173.96 166.57 A60 60 0 1 1 173.96 89.43 Z"/><path fill="#F28C28" d="M186 104h48v48h-48z"/></g><text x="102" y="47" font-size="17" font-weight="700" fill="#0B2545">clearcargo.ae</text><path fill="#0B2545" d="M264 30h46c8 0 14 3 18 10l18 28v28h-82z"/><path fill="#BFD3E8" d="M296 39h16l15 24h-31z"/><rect x="6" y="88" width="340" height="8" fill="#4F5F74"/><g class="wheel"><circle cx="40" cy="98" r="17" fill="#07192F"/><circle cx="40" cy="98" r="8.84" fill="#C9D3DF"/><path d="M31.16 98h17.68M40 89.16v17.68" stroke="#4F5F74" stroke-width="2"/></g><g class="wheel"><circle cx="80" cy="98" r="17" fill="#07192F"/><circle cx="80" cy="98" r="8.84" fill="#C9D3DF"/><path d="M71.16 98h17.68M80 89.16v17.68" stroke="#4F5F74" stroke-width="2"/></g><g class="wheel"><circle cx="242" cy="98" r="17" fill="#07192F"/><circle cx="242" cy="98" r="8.84" fill="#C9D3DF"/><path d="M233.16 98h17.68M242 89.16v17.68" stroke="#4F5F74" stroke-width="2"/></g><g class="wheel"><circle cx="318" cy="98" r="17" fill="#07192F"/><circle cx="318" cy="98" r="8.84" fill="#C9D3DF"/><path d="M309.16 98h17.68M318 89.16v17.68" stroke="#4F5F74" stroke-width="2"/></g></svg></div>
+      </div>
+      <div class="lane-sea">
+        <p class="wrap lane-label"><b>Sea</b> Jebel Ali Free Zone</p>
+        <div class="rig rig-ship" data-rig="sea"><div class="bob"><svg viewBox="0 0 440 150" aria-hidden="true"><rect x="78" y="76" width="31" height="19" fill="#F28C28"/><rect x="111" y="76" width="31" height="19" fill="#FFB25E"/><rect x="144" y="76" width="31" height="19" fill="#C9D3DF"/><rect x="177" y="76" width="31" height="19" fill="#4F5F74"/><rect x="210" y="76" width="31" height="19" fill="#F28C28"/><rect x="243" y="76" width="31" height="19" fill="#FFB25E"/><rect x="276" y="76" width="31" height="19" fill="#C9D3DF"/><rect x="309" y="76" width="31" height="19" fill="#4F5F74"/><rect x="78" y="55" width="31" height="19" fill="#C9D3DF"/><rect x="111" y="55" width="31" height="19" fill="#4F5F74"/><rect x="144" y="55" width="31" height="19" fill="#F28C28"/><rect x="177" y="55" width="31" height="19" fill="#FFB25E"/><rect x="210" y="55" width="31" height="19" fill="#C9D3DF"/><rect x="243" y="55" width="31" height="19" fill="#4F5F74"/><rect x="276" y="55" width="31" height="19" fill="#F28C28"/><rect x="108" y="34" width="31" height="19" fill="#F28C28"/><rect x="141" y="34" width="31" height="19" fill="#FFB25E"/><rect x="174" y="34" width="31" height="19" fill="#C9D3DF"/><rect x="207" y="34" width="31" height="19" fill="#4F5F74"/><rect x="240" y="34" width="31" height="19" fill="#F28C28"/><path fill="#fff" stroke="#0B2545" stroke-width="2.5" d="M24 96V34h40v62z"/><path stroke="#0B2545" stroke-width="6" stroke-dasharray="7 5" d="M30 46h30M30 62h30"/><path stroke="#0B2545" stroke-width="3" d="M44 34V10M34 18h20"/><path fill="#0B2545" d="M8 96h424l-34 40H36z"/><path fill="#F28C28" d="M30 128h375l-7 8H36z"/><g transform="translate(150 99) scale(0.095)"><path fill="#fff" d="M207.67 61.15 A104 104 0 1 0 207.67 194.85 L173.96 166.57 A60 60 0 1 1 173.96 89.43 Z"/><path fill="#F28C28" d="M186 104h48v48h-48z"/></g><text x="178" y="116" font-size="15" font-weight="700" fill="#fff">clearcargo.ae</text></svg></div></div>
+        <span class="wave w1"></span><span class="wave w2"></span>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="commit-title">
       <div class="wrap">
-        <div class="head">
+        <div class="head reveal">
           <div><p class="eyebrow">Our commitment</p><h2 id="commit-title">Clarity at every stage of your shipment</h2></div>
           <p>Clear Cargo Logistics DWC-LLC is a freight and logistics company based at Dubai World Central. Every shipment gets a named coordinator.</p>
         </div>
@@ -126,7 +149,7 @@
 
     <section id="services" class="section sand">
       <div class="wrap">
-        <div class="head">
+        <div class="head reveal">
           <div><p class="eyebrow">Services</p><h2>Everything between pickup and delivery</h2></div>
           <p>Use one service or the whole chain, with one point of contact throughout.</p>
         </div>
@@ -173,11 +196,11 @@
 
     <section id="how" class="section dark on-dark">
       <div class="wrap">
-        <div class="head">
+        <div class="head reveal">
           <div><p class="eyebrow">How it works</p><h2>A disciplined process in four steps</h2></div>
           <p>The plan is agreed with you before anything moves.</p>
         </div>
-        <ol class="process">
+        <ol class="process draw">
           <li class="reveal"><h3>Tell us what you ship</h3><p>Send cargo details, origin and destination. We reply with an itemised quote.</p></li>
           <li class="reveal"><h3>We plan the route</h3><p>Mode, carrier, documents and customs plan agreed with you.</p></li>
           <li class="reveal"><h3>Cargo moves</h3><p>Pickup, clearance and transit handled, with updates at each handover.</p></li>
@@ -188,7 +211,7 @@
 
     <section id="coverage" class="section">
       <div class="wrap">
-        <div class="head">
+        <div class="head reveal">
           <div><p class="eyebrow">Coverage</p><h2>Based in Dubai South, connected to the region</h2></div>
           <p>Direct access to sea and air gateways, with local pickup and delivery in every emirate.</p>
         </div>
@@ -207,7 +230,7 @@
 
     <section id="quote" class="section sand">
       <div class="wrap quote-grid">
-        <div>
+        <div class="reveal">
           <p class="eyebrow">Request a quote</p>
           <h2>Tell us what you need to move</h2>
           <p>We reply within one working day with a clear, itemised quote.</p>
@@ -217,7 +240,7 @@
             <li>A named coordinator from day one</li>
           </ul>
         </div>
-        <form id="quote-form" class="form" novalidate>
+        <form id="quote-form" class="form reveal" novalidate>
           <div class="row">
             <div class="field"><label for="q-name">Your name *</label><input id="q-name" name="name" type="text" autocomplete="name" required></div>
             <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" type="text" autocomplete="organization"></div>
@@ -247,7 +270,7 @@
 
     <section id="faq" class="section">
       <div class="wrap faq-grid">
-        <div>
+        <div class="reveal">
           <p class="eyebrow">FAQ</p>
           <h2>Common questions</h2>
           <p>Anything else, ask us directly.</p>
@@ -267,11 +290,11 @@
 
     <section id="contact" class="section dark on-dark">
       <div class="wrap">
-        <div class="head">
+        <div class="head reveal">
           <div><p class="eyebrow">Contact</p><h2>Talk to a person</h2></div>
           <p>Office hours Sunday to Thursday, 8:00–18:00 (GST).</p>
         </div>
-        <ul class="contact-list">
+        <ul class="contact-list reveal">
           <li><span>Email</span><a data-contact="email" href="mailto:info@clearcargo.ae">info@clearcargo.ae</a></li>
           <li><span>Phone</span><a data-contact="phone" href="tel:+971557159767">+971 55 715 9767</a></li>
           <li><span>WhatsApp</span><a data-contact="whatsapp" href="https://wa.me/971543783961" rel="noopener">+971 54 378 3961</a></li>
@@ -305,5 +328,6 @@
   </footer>
 
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/motion.js" defer></script>
 </body>
 </html>

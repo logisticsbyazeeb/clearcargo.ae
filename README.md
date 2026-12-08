@@ -30,6 +30,7 @@ index.html               single-page site
 assets/css/corporate.css homepage styles (brand colours are CSS variables at the top)
 assets/css/styles.css    styles for offers.html and scratch.html
 assets/js/main.js        menu, forms, scroll effects, CONFIG
+assets/js/motion.js      homepage scroll animations
 assets/img/              logos, icons, social-share image
 assets/fonts/            Poppins (self-hosted)
 favicon.svg / .ico, apple-touch-icon.png, site.webmanifest, robots.txt, sitemap.xml

@@ -224,6 +224,60 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
 .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease, box-shadow .25s; }
 .js .reveal.in { opacity: 1; transform: none; }
 
+/* ---------- Journey scene ---------- */
+.journey { overflow: hidden; padding-top: var(--space); background: linear-gradient(#F4F8FC, #E4EEF8); }
+.journey-head h2 { max-width: 16em; }
+.lane-air, .lane-road, .lane-sea { position: relative; }
+.lane-air { height: 230px; }
+.lane-road { height: 150px; }
+.lane-sea { height: 190px; }
+.lane-label { position: absolute; left: 0; right: 0; z-index: 2; font-size: .85rem; color: var(--slate); }
+.lane-label b { margin-right: 10px; font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--ink); }
+.lane-air .lane-label { top: 24px; }
+.lane-road .lane-label { top: 0; }
+.lane-sea .lane-label { bottom: 18px; color: var(--mist); }
+.lane-sea .lane-label b { color: var(--white); }
+.rig { position: absolute; left: 0; will-change: transform; }
+.rig svg { width: 100%; height: auto; font-family: var(--font); }
+.rig-plane { top: 62px; width: clamp(200px, 30vw, 390px); }
+.rig-truck { bottom: 7px; width: clamp(200px, 28vw, 370px); }
+.rig-ship { bottom: 60px; width: clamp(250px, 38vw, 500px); }
+.lane-road::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: var(--slate); }
+.lane-road::before { content: ""; position: absolute; z-index: 1; left: 0; right: 0; bottom: 5px; height: 2px; background: repeating-linear-gradient(90deg, #fff 0 24px, transparent 24px 48px); }
+.lane-sea { background: linear-gradient(transparent 63%, #17406F 63%, var(--ink)); }
+.wheel { transform-box: fill-box; transform-origin: center; transform: rotate(var(--spin, 0deg)); }
+.float { animation: float 5s ease-in-out infinite; }
+.bob { transform-origin: 50% 90%; animation: bob 6s ease-in-out infinite; }
+.wave { position: absolute; left: -120px; right: -120px; height: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='18'%3E%3Cpath d='M0 9q30-9 60 0t60 0v9H0z' fill='%2317406F'/%3E%3C/svg%3E") repeat-x; }
+.w1 { bottom: 62px; animation: sail 7s linear infinite; }
+.w2 { bottom: 50px; opacity: .8; animation: sail 11s linear infinite reverse; }
+.cloud { position: absolute; width: 150px; height: 36px; border-radius: 40px; background: var(--white); animation: drift 38s linear infinite; }
+.cloud::before { content: ""; position: absolute; left: 32px; bottom: 12px; width: 62px; height: 54px; border-radius: 50%; background: inherit; }
+.c1 { top: 30px; animation-delay: -6s; }
+.c2 { top: 130px; scale: .7; animation-duration: 55s; animation-delay: -30s; }
+.c3 { top: 70px; scale: .5; animation-duration: 70s; animation-delay: -55s; }
+
+/* ---------- Entrance and scroll motion ---------- */
+.progress { position: absolute; left: 0; right: 0; bottom: -1px; height: 3px; background: var(--orange); transform-origin: left; transform: scaleX(0); }
+.hero-grid > div > * { animation: rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+.hero-grid > div > :nth-child(2) { animation-delay: .1s; }
+.hero-grid > div > :nth-child(3) { animation-delay: .22s; }
+.hero-grid > div > :nth-child(4) { animation-delay: .32s; }
+.hero-grid > div > :nth-child(5) { animation-delay: .42s; }
+.network { animation: appear 1s .2s both; }
+.network .lane-draw { stroke-dasharray: 100; animation: draw 1.4s .5s ease-out both; }
+.js .draw li { border-top-color: transparent; }
+.draw li > h3, .draw li > p { position: relative; }
+.js .draw li { background: linear-gradient(var(--line-dark), var(--line-dark)) left top / 0 1px no-repeat; transition: opacity .6s ease, transform .6s ease, background-size .9s ease .2s; }
+.js .draw li.in { background-size: 100% 1px; }
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+@keyframes appear { from { opacity: 0; transform: scale(.94); } }
+@keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+@keyframes float { 50% { transform: translateY(-9px); } }
+@keyframes bob { 50% { transform: translateY(3px) rotate(.6deg); } }
+@keyframes sail { to { transform: translateX(-120px); } }
+@keyframes drift { from { left: 100%; } to { left: -200px; } }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1020px) {
   .hero-grid, .head, .quote-grid, .faq-grid, .track .wrap { grid-template-columns: 1fr; }
@@ -268,5 +322,6 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
   .network .pulse { display: none; }
+  .cloud { left: 70%; }
   .js .reveal { opacity: 1; transform: none; }
 }
