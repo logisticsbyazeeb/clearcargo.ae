@@ -63,7 +63,7 @@
       });
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.1 });
     reveals.forEach(function (el, i) {
-      el.style.transitionDelay = (i % 3) * 80 + "ms";
+      el.style.setProperty("--d", (i % 3) * 50 + "ms");
       io.observe(el);
     });
 
@@ -86,6 +86,17 @@
   } else {
     reveals.forEach(function (el) { el.classList.add("in"); });
   }
+
+  // ---------- Service links preselect the quote form ----------
+  var serviceSelect = document.getElementById("q-service");
+  document.querySelectorAll("[data-service]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      if (serviceSelect) {
+        serviceSelect.value = link.getAttribute("data-service");
+        serviceSelect.removeAttribute("aria-invalid");
+      }
+    });
+  });
 
   // ---------- Helpers ----------
   function say(el, text, kind) {

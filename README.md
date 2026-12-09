@@ -27,8 +27,10 @@ Static website (HTML, CSS, a little JavaScript). No build step, no dependencies,
 ```
 index.html               single-page site
 404.html                 not-found page
-assets/css/styles.css    all styles (brand colours are CSS variables at the top)
+assets/css/corporate.css homepage styles (brand colours are CSS variables at the top)
+assets/css/styles.css    styles for offers.html and scratch.html
 assets/js/main.js        menu, forms, scroll effects, CONFIG
+assets/js/motion.js      homepage scroll animations
 assets/img/              logos, icons, social-share image
 assets/fonts/            Poppins (self-hosted)
 favicon.svg / .ico, apple-touch-icon.png, site.webmanifest, robots.txt, sitemap.xml
