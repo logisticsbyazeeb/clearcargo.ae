@@ -36,6 +36,13 @@
     "areaServed": "AE"
   }
   </script>
+
+  <style>
+    .service svg.landing-art{width:88px;height:88px;margin:0 0 24px;padding:12px;border-radius:18px;background:linear-gradient(145deg,#F5F2EC,#fff);box-shadow:0 12px 24px rgba(11,37,69,.08);overflow:visible;transition:transform .25s ease,box-shadow .25s ease}
+    .service:hover svg.landing-art{transform:translateY(-3px);box-shadow:0 16px 28px rgba(11,37,69,.12)}
+    @media(max-width:640px){.service svg.landing-art{width:76px;height:76px;margin-bottom:18px}}
+    @media(prefers-reduced-motion:reduce){.service svg.landing-art{transition:none}.service:hover svg.landing-art{transform:none}}
+  </style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -162,19 +169,19 @@
         </div>
         <div class="services">
           <article class="service reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5"/></svg>
+            <svg class="landing-art" viewBox="0 0 72 72" role="img" aria-label="Customs documents checked"><path d="M16 8h26l12 12v35a5 5 0 0 1-5 5H16a5 5 0 0 1-5-5V13a5 5 0 0 1 5-5Z" fill="#fff" stroke="#0B2545" stroke-width="2"/><path d="M42 8v13h12" fill="#F5F2EC" stroke="#0B2545" stroke-width="2" stroke-linejoin="round"/><rect x="20" y="27" width="16" height="4" rx="2" fill="#F28C28"/><path d="M20 38h20M20 45h15" stroke="#9FB0C3" stroke-width="2.5" stroke-linecap="round"/><circle cx="49" cy="49" r="14" fill="#F28C28"/><path d="m42 49 5 5 9-11" fill="none" stroke="#0B2545" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
             <h3>Customs clearance</h3>
             <p>Import, export and transit declarations, duty calculation and permits, prepared right the first time.</p>
             <a class="more" href="#quote" data-service="Customs clearance">Quote customs clearance</a>
           </article>
           <article class="service reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3zM8 20v-6h8v6"/></svg>
+            <svg class="landing-art" viewBox="0 0 72 72" role="img" aria-label="Organized warehouse storage"><path d="m8 28 28-17 28 17v34H8z" fill="#fff" stroke="#0B2545" stroke-width="2" stroke-linejoin="round"/><path d="m8 28 28 15 28-15M36 43v19" fill="none" stroke="#F28C28" stroke-width="2.5" stroke-linejoin="round"/><rect x="15" y="34" width="14" height="12" rx="1.5" fill="#F5F2EC" stroke="#0B2545" stroke-width="1.5"/><path d="M22 34v12M15 40h14" stroke="#F28C28" stroke-width="1.5"/><rect x="42" y="48" width="14" height="12" rx="1.5" fill="#F5F2EC" stroke="#0B2545" stroke-width="1.5"/><path d="M49 48v12M42 54h14" stroke="#F28C28" stroke-width="1.5"/></svg>
             <h3>Warehousing</h3>
             <p>Storage, pick-and-pack and cross-docking, with stock visible to you at all times.</p>
             <a class="more" href="#quote" data-service="Warehousing">Quote warehousing</a>
           </article>
           <article class="service reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <svg class="landing-art" viewBox="0 0 72 72" role="img" aria-label="Last-mile delivery truck"><path d="M8 20h34v30H8z" fill="#fff" stroke="#0B2545" stroke-width="2" stroke-linejoin="round"/><path d="M42 31h12l10 11v8H42z" fill="#F5F2EC" stroke="#0B2545" stroke-width="2" stroke-linejoin="round"/><path d="M47 35h6l7 8H47z" fill="#9FB0C3"/><rect x="14" y="26" width="22" height="17" rx="2" fill="#F28C28"/><path d="M18 31h14M18 36h14" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="22" cy="52" r="6" fill="#0B2545"/><circle cx="22" cy="52" r="2.5" fill="#F5F2EC"/><circle cx="53" cy="52" r="6" fill="#0B2545"/><circle cx="53" cy="52" r="2.5" fill="#F5F2EC"/><path d="M8 60h56" stroke="#F28C28" stroke-width="2" stroke-linecap="round"/></svg>
             <h3>Last-mile delivery</h3>
             <p>Scheduled delivery to businesses and homes, with proof of delivery on every drop.</p>
             <a class="more" href="#quote" data-service="Last-mile delivery">Quote last-mile delivery</a>
