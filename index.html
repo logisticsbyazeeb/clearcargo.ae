@@ -66,7 +66,16 @@
     .world-map .legend-route{stroke:#F28C28;stroke-width:2;stroke-dasharray:7 6}
     .world-map .legend-planned-line{stroke:#B7C7D9;stroke-width:2;stroke-dasharray:3 6}
     .world-map .map-legend .legend-note{fill:#9FB0C3;font-size:10px;font-weight:600;letter-spacing:.8px}
-    </style>
+    
+    /* Slow, lightweight cloud drift behind the hero map and copy. */
+    .hero{position:relative;isolation:isolate;overflow:hidden}
+    .hero::before,.hero::after{content:"";position:absolute;z-index:0;inset:-14% -8%;pointer-events:none;filter:blur(34px);will-change:transform;}
+    .hero::before{opacity:.58;background:radial-gradient(ellipse 28% 24% at 18% 42%,rgba(201,220,238,.16),transparent 72%),radial-gradient(ellipse 24% 18% at 48% 67%,rgba(159,188,216,.13),transparent 74%),radial-gradient(ellipse 30% 24% at 77% 34%,rgba(223,234,244,.12),transparent 72%);animation:clearcargo-cloud-drift 38s ease-in-out infinite alternate}
+    .hero::after{opacity:.36;background:radial-gradient(ellipse 25% 20% at 31% 72%,rgba(204,222,239,.12),transparent 72%),radial-gradient(ellipse 29% 22% at 68% 55%,rgba(162,191,218,.13),transparent 73%),radial-gradient(ellipse 20% 19% at 91% 23%,rgba(226,237,247,.1),transparent 72%);animation:clearcargo-cloud-drift 54s ease-in-out infinite alternate-reverse}
+    .hero-grid{position:relative;z-index:1}
+    @keyframes clearcargo-cloud-drift{from{transform:translate3d(-1.5%,.4%,0) scale(1)}to{transform:translate3d(1.5%,-.7%,0) scale(1.035)}}
+    @media(prefers-reduced-motion:reduce){.hero::before,.hero::after{animation:none;transform:none}}
+</style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
