@@ -281,7 +281,8 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   :root { --header-h: 68px; }
   .topbar { display: none; }
   .nav-toggle { display: block; }
-  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100vh - var(--header-h)); overflow: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px 24px; background: var(--white); border-bottom: 1px solid var(--line); box-shadow: 0 20px 30px rgba(7, 25, 47, .12); }
+  body.menu-open { overflow: hidden; }
+  .nav { display: none; position: fixed; z-index: 51; top: var(--header-h); bottom: 0; left: 0; right: 0; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); max-height: none; overflow: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 20px calc(24px + env(safe-area-inset-bottom)); background: var(--white); border-bottom: 1px solid var(--line); box-shadow: 0 20px 30px rgba(7, 25, 47, .12); }
   .nav.open { display: flex; }
   .nav a:not(.btn) { padding: 14px 0; font-size: 1.05rem; border-bottom: 1px solid var(--line); }
   .nav a:not(.btn)::after { display: none; }
