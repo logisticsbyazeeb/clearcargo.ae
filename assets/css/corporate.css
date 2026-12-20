@@ -42,6 +42,7 @@ p { margin: 0; text-wrap: pretty; }
 ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
 .wrap { width: 100%; max-width: 1248px; margin: 0 auto; padding: 0 32px; }
+@media (min-width: 1600px) { .wrap { max-width: calc(100vw - 64px); } }
 .sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .skip { position: absolute; left: 16px; top: -100px; z-index: 100; padding: 10px 16px; background: var(--orange); font-weight: 600; }
 .skip:focus { top: 12px; }
