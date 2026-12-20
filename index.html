@@ -47,6 +47,8 @@
     .world-map .world-grid path{fill:none;stroke:rgba(255,255,255,.09);stroke-width:1;stroke-dasharray:2 8}
     .world-map .country{fill:#17395E;stroke:#8FA5BD;stroke-width:.65;stroke-opacity:.68;stroke-linejoin:round;vector-effect:non-scaling-stroke}
     .world-map .country-ARE{fill:#F28C28;stroke:#fff;stroke-width:1.4;stroke-opacity:1}
+    .world-map .country-SAU{fill:#F28C28;stroke:#fff;stroke-width:1.1;stroke-opacity:1}
+    .world-map .legend-road{stroke:#F28C28;stroke-width:3;stroke-linecap:round}
     .world-map .route-line{fill:none;stroke:#F28C28;stroke-width:2;stroke-dasharray:7 7;stroke-linecap:round;opacity:.96;vector-effect:non-scaling-stroke}
     .world-map .route-active{fill:none;stroke:#F28C28;stroke-width:2.6;stroke-linecap:round;vector-effect:non-scaling-stroke}
     .world-map .trade-lane{fill:none;stroke:#86A9CC;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:2 7;opacity:.84;vector-effect:non-scaling-stroke}
@@ -139,6 +141,9 @@
           <g class="route-layer" aria-hidden="true"><path class="route-line route-1" d="M647 178 Q455 39 253.6 125.1"/><circle class="route-node" cx="253.6" cy="125.1" r="4"/><text class="region-label" x="250" y="112" text-anchor="middle">North America</text><path class="route-line route-2" d="M647 178 Q555 62 496.1 89.1"/><circle class="route-node" cx="496.1" cy="89.1" r="4"/><text class="region-label" x="492" y="69" text-anchor="middle">Europe</text><path class="route-line route-3" d="M647 178 Q700 80 763.1 142.4"/><circle class="route-node" cx="763.1" cy="142.4" r="4"/><text class="region-label" x="779" y="117" text-anchor="middle">Asia Pacific</text><path class="route-line route-4" d="M647 178 Q615 302 564 346"/><circle class="route-node" cx="564" cy="346" r="4"/><text class="region-label" x="565" y="376" text-anchor="middle">Africa</text>
             <path class="route-active" d="M647 178 Q689 181 727 220"/>
             <circle class="india-node" cx="727" cy="220" r="6"/>
+            <path class="route-active" d="M647 178 Q633 166 617 184"/>
+            <circle class="india-node" cx="617" cy="184" r="5"/>
+            <text class="planned-label" x="610" y="201" text-anchor="end">SAUDI · ROAD</text>
             <text class="planned-label" x="745" y="224">UAE–India</text><text class="active-sub" x="745" y="240">ACTIVE</text>
             <circle class="dubai-halo" cx="647" cy="178" r="18"/><circle class="dubai-pin" cx="647" cy="178" r="7"/>
             <path class="dubai-leader" d="M660 166 651 175"/><rect class="dubai-card" x="661" y="140" width="139" height="34" rx="7"/>
@@ -146,11 +151,11 @@
           </g>
           <g class="map-legend">
             <rect x="22" y="504" width="956" height="50" rx="9"/>
-            <circle class="legend-uae" cx="43" cy="537" r="6"/><text x="57" y="541">Dubai / UAE hub</text>
-            <path class="legend-route" d="M205 537h34"/><text x="246" y="541">Dubai connections</text>
-            <path class="legend-trade" d="M400 537h34"/><text x="441" y="541">Major sea lanes</text>
-            <path class="legend-cape" d="M590 537h34"/><text x="631" y="541">Cape alternative</text>
-            <circle class="india-node" cx="792" cy="537" r="5"/><text x="805" y="541">UAE–India active</text>
+            <circle class="legend-uae" cx="43" cy="537" r="6"/><text x="56" y="541">Dubai hub</text>
+            <path class="legend-road" d="M135 537h30"/><text x="172" y="541">Saudi road</text>
+            <path class="legend-trade" d="M270 537h30"/><text x="307" y="541">Major sea lanes</text>
+            <path class="legend-cape" d="M435 537h30"/><text x="472" y="541">Cape route</text>
+            <circle class="india-node" cx="570" cy="537" r="5"/><text x="582" y="541">UAE–India</text>
             <text class="legend-note" x="965" y="510" text-anchor="end">SCHEMATIC · ROUTES VARY BY SHIPMENT</text>
           </g>
         </svg>
@@ -268,7 +273,7 @@
         <div class="roadmap">
           <div class="reveal"><small>Today</small><h3>United Arab Emirates</h3><p>Dubai, Abu Dhabi, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah.</p></div>
           <div class="reveal"><small>Now</small><h3>UAE–India freight</h3><p>Active freight service between the UAE and India, including Kerala and South India via Vizhinjam.</p></div>
-          <div class="reveal"><small>Later</small><h3>GCC and worldwide</h3><p>The GCC states, then global lanes.</p></div>
+          <div class="reveal"><small>Now</small><h3>Saudi Arabia &amp; GCC</h3><p>Land freight for all cargo types between the UAE, Saudi Arabia and across the GCC.</p></div>
         </div>
       </div>
     </section>
@@ -324,6 +329,7 @@
         <div>
         <details><summary>How fast will I get a quote?</summary><p>Usually within one working day. Urgent air shipments: mark it in the form or message us on WhatsApp.</p></details>
         <details><summary>Do you ship to India?</summary><p>Yes. We handle freight between the UAE and India, including Kerala and South India via Vizhinjam. Send your shipment details for a route-specific quote.</p></details>
+        <details><summary>Do you arrange land freight to Saudi Arabia?</summary><p>Yes. We arrange land freight from the UAE to Saudi Arabia and across the GCC for all cargo types. Share the cargo and route details so we can confirm the right vehicle and requirements.</p></details>
         <details><summary>Where are you based?</summary><p>Clear Cargo Logistics DWC-LLC operates from the Dubai World Central, with access to the Jebel Ali Free Zone for sea shipping and Al Maktoum International Airport for air cargo.</p></details>
         <details><summary>Do you handle customs clearance on its own?</summary><p>Yes. You can use clearance without our freight service. Send us the commercial invoice, packing list and bill of lading or airway bill.</p></details>
         <details><summary>Can you ship dangerous or restricted goods?</summary><p>Some, with the right permits and packaging. Tell us what the cargo is when you request a quote and we will confirm what is possible.</p></details>
