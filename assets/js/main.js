@@ -111,6 +111,8 @@
   // ---------- Tracking ----------
   var trackForm = document.getElementById("track-form");
   if (trackForm) {
+    var initialRef = new URLSearchParams(window.location.search).get("ref");
+    if (initialRef) trackForm.elements.ref.value = initialRef;
     var trackMsg = document.getElementById("track-msg");
     trackForm.addEventListener("submit", function (e) {
       e.preventDefault();
