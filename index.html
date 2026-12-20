@@ -146,8 +146,14 @@
         <a href="#coverage">Coverage</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
+        <a class="track-nav" href="track.html">Track shipment</a>
         <a class="btn btn-primary" href="#quote">Request a quote</a>
       </nav>
+      <form class="header-track" action="track.html" method="get" role="search">
+        <label class="sr" for="header-track-ref">Track a shipment by reference</label>
+        <input id="header-track-ref" name="ref" type="text" autocomplete="off" placeholder="Tracking reference">
+        <button class="btn btn-primary" type="submit">Track</button>
+      </form>
     </div>
   </header>
 
@@ -198,20 +204,7 @@
       </div>
       </div>
 
-      <div class="track">
-        <div class="wrap">
-          <div>
-            <h2 id="track-title">Track a shipment</h2>
-            <p>Enter your clearcargo reference or bill of lading number.</p>
-          </div>
-          <form id="track-form" aria-labelledby="track-title" novalidate>
-            <label for="track-ref" class="sr">Reference number</label>
-            <input id="track-ref" name="ref" type="text" autocomplete="off" placeholder="e.g. CC-2026-0001" required>
-            <button class="btn btn-primary" type="submit">Track</button>
-          </form>
-          <p id="track-msg" class="msg" role="status" aria-live="polite"></p>
-        </div>
-      </div>
+
     </section>
 
     <section class="section sand" aria-labelledby="commit-title">
