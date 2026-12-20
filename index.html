@@ -349,9 +349,9 @@
           <div><p class="eyebrow">Google Reviews</p><h2>Help others ship with confidence</h2></div>
           <p>Used Clear Cargo? Share an honest review on Google. Your feedback helps other businesses choose their logistics partner.</p>
         </div>
-        <div class="customer-count" aria-label="13 customers served daily in UAE local markets">
-          <span class="customer-count-number" data-count="13" aria-hidden="true">0</span>
-          <p class="customer-count-copy">customers served daily in UAE local markets</p>
+        <div class="customer-count" aria-label="340 customers handled in UAE local markets">
+          <span class="customer-count-number" data-count="340" aria-hidden="true">0</span>
+          <p class="customer-count-copy">customers handled in UAE local markets</p>
         </div>
         <div class="review-actions">
           <a class="btn btn-primary" href="https://www.google.com/maps/place/Clear+Cargo+Logistics+DWC+LLC/@24.9089461,55.1184991,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f0d0049f3a73d:0xa5eca4703d62c63c!8m2!3d24.9089461!4d55.1184991!16s%2Fg%2F11_0r1rg4v" target="_blank" rel="noopener noreferrer">Review us on Google</a>
@@ -403,10 +403,18 @@
     (() => {
       const count = document.querySelector("[data-count]");
       if (!count) return;
-      const target = Number(count.dataset.count) || 13;
+      const target = Number(count.dataset.count) || 340;
+      const addScheduledCustomer = () => {
+        window.setInterval(() => {
+          const next = Number(count.textContent) + 1;
+          count.textContent = next;
+          count.parentElement.setAttribute("aria-label", next + " customers handled in UAE local markets");
+        }, 30 * 60 * 1000);
+      };
       const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (reduced || !("IntersectionObserver" in window)) {
         count.textContent = target;
+        addScheduledCustomer();
         return;
       }
       const observer = new IntersectionObserver((entries) => {
@@ -418,6 +426,7 @@
           const progress = Math.min((now - start) / duration, 1);
           count.textContent = Math.round(target * (1 - Math.pow(1 - progress, 3)));
           if (progress < 1) requestAnimationFrame(tick);
+          else addScheduledCustomer();
         };
         requestAnimationFrame(tick);
       }, { threshold: 0.55 });
