@@ -4,7 +4,7 @@
   var bar = document.querySelector(".progress");
   var still = window.matchMedia("(prefers-reduced-motion: reduce)");
   var rigs = Array.prototype.map.call(document.querySelectorAll("[data-rig]"), function (el) {
-    return { el: el, wheels: el.querySelectorAll(".wheel"), x: null };
+    return { el: el, wheels: el.querySelectorAll(".wheel"), x: null, y: null };
   });
   var running = false;
 
@@ -18,12 +18,16 @@
       var route = r.el.parentElement;
       var box = route.getBoundingClientRect();
       var p = still.matches ? 0.5 : clamp((window.innerHeight - box.top) / (window.innerHeight + box.height));
-      return (route.clientWidth - r.el.offsetWidth) * p;
+      return {
+        x: (route.clientWidth - r.el.offsetWidth) * p,
+        y: r.el.dataset.rig === "air" ? -Math.min(42, route.clientWidth * 0.05) * p : 0
+      };
     });
     rigs.forEach(function (r, i) {
-      r.x = r.x === null || still.matches ? next[i] : r.x + (next[i] - r.x) * 0.14;
-      if (Math.abs(next[i] - r.x) > 0.5) moving = true;
-      r.el.style.transform = "translate3d(" + r.x.toFixed(1) + "px,0,0)";
+      r.x = r.x === null || still.matches ? next[i].x : r.x + (next[i].x - r.x) * 0.14;
+      r.y = r.y === null || still.matches ? next[i].y : r.y + (next[i].y - r.y) * 0.14;
+      if (Math.abs(next[i].x - r.x) > 0.5 || Math.abs(next[i].y - r.y) > 0.5) moving = true;
+      r.el.style.transform = "translate3d(" + r.x.toFixed(1) + "px," + r.y.toFixed(1) + "px,0)";
       for (var w = 0; w < r.wheels.length; w++) r.wheels[w].style.transform = "rotate(" + Math.round(r.x * 5) + "deg)";
     });
     if (moving) requestAnimationFrame(frame);
