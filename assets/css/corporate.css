@@ -84,7 +84,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- Hero ---------- */
-.hero { background: radial-gradient(900px 600px at 78% 30%, #143863, transparent 70%), var(--ink); color: var(--white); }
+.hero { background: radial-gradient(980px 700px at 78% 36%, #1D4F80 0%, #143B68 42%, rgba(11, 37, 69, 0) 77%), linear-gradient(112deg, #081B33 0%, #0B2545 48%, #12365D 100%); color: var(--white); }
 .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; padding-top: clamp(32px, 5vh, 80px); padding-bottom: clamp(32px, 5vh, 72px); }
 .hero h1 span { display: block; color: var(--orange); }
 .hero-sub { margin-top: 20px; font-size: 1.3rem; font-weight: 600; line-height: 1.45; max-width: 24em; }
