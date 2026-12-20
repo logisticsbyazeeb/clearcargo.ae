@@ -27,6 +27,7 @@
     toggle.setAttribute("aria-expanded", "false");
     toggle.setAttribute("aria-label", "Menu");
     nav.classList.remove("open");
+    document.body.classList.remove("menu-open");
   }
   if (toggle && nav) {
     toggle.addEventListener("click", function () {
@@ -34,6 +35,7 @@
       toggle.setAttribute("aria-expanded", String(!open));
       toggle.setAttribute("aria-label", open ? "Menu" : "Close menu");
       nav.classList.toggle("open", !open);
+      document.body.classList.toggle("menu-open", !open);
     });
     nav.addEventListener("click", function (e) {
       if (e.target.closest("a")) closeMenu();
