@@ -326,7 +326,6 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   }
   body { color: #edf2f8; background: #0b1421; }
   .site-header, .nav { background: #111e2d; }
-  .site-header .brand img { filter: brightness(0) invert(1); }
   .nav-toggle span { background: #edf2f8; }
   .sand { background: #111e2d; }
   .service, .form { background: #16263a; }
