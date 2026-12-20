@@ -203,7 +203,7 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
 
 /* Footer */
 .site-footer { background: var(--deep); color: var(--mist); padding: 72px 0 32px; font-size: .9rem; }
-.foot { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 40px; }
+.foot { display: grid; grid-template-columns: 1.4fr .8fr 1fr .9fr; gap: 32px; align-items: start; }
 .foot img { height: 40px; width: auto; margin-bottom: 20px; }
 .foot p { max-width: 30em; }
 .foot h2 { margin-bottom: 14px; font-size: .75rem; letter-spacing: .18em; text-transform: uppercase; color: var(--white); }
@@ -274,6 +274,7 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   .process { row-gap: 48px; }
   .quote-grid, .faq-grid { gap: 48px; }
   .contact-list { grid-template-columns: 1fr; }
+  .foot { grid-template-columns: 1.2fr 1fr; gap: 36px 28px; }
   .roadmap { grid-template-columns: repeat(2, 1fr); }
   .contact-list li, .contact-list li + li { padding: 24px 0; border-left: 0; }
   .contact-list li + li { border-top: 1px solid var(--line-dark); }
