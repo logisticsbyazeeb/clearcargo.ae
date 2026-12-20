@@ -9,10 +9,10 @@
   src: url("../fonts/poppins-700.woff2") format("woff2"), url("../fonts/poppins-700.woff") format("woff"); }
 
 :root {
-  --ink: #0B2545;
-  --deep: #07192F;
-  --orange: #F28C28;
-  --orange-hover: #FF9F45;
+  --ink: #0A2342;
+  --deep: #06152A;
+  --orange: #FF8A1F;
+  --orange-hover: #FFA13D;
   --slate: #4F5F74;
   --mist: #A9B8CA;
   --sand: #F6F4EF;
@@ -84,7 +84,7 @@ ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
 .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- Hero ---------- */
-.hero { background: radial-gradient(980px 700px at 78% 36%, #1D4F80 0%, #143B68 42%, rgba(11, 37, 69, 0) 77%), linear-gradient(112deg, #081B33 0%, #0B2545 48%, #12365D 100%); color: var(--white); }
+.hero { background: radial-gradient(760px 560px at 78% 34%, rgba(30, 91, 151, .52) 0%, rgba(18, 57, 101, .22) 45%, transparent 76%), linear-gradient(112deg, #06152A 0%, #0A2342 52%, #102F55 100%); color: var(--white); }
 .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: center; padding-top: clamp(32px, 5vh, 80px); padding-bottom: clamp(32px, 5vh, 72px); }
 .hero h1 span { display: block; color: var(--orange); }
 .hero-sub { margin-top: 20px; font-size: 1.3rem; font-weight: 600; line-height: 1.45; max-width: 24em; }
