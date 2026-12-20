@@ -222,7 +222,7 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
 .route-air::after { bottom: 34px; background: repeating-linear-gradient(90deg, var(--mist) 0 6px, transparent 6px 14px); transform: rotate(-3deg); transform-origin: left center; }
 .route-air .rig svg { transform: rotate(-3deg); transform-origin: center; }
 .route-sea::after { bottom: 15px; height: 6px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='6'%3E%3Cpath d='M0 3q6-4 12 0t12 0' fill='none' stroke='%23A9B8CA'/%3E%3C/svg%3E") repeat-x; }
-.rig { position: absolute; left: 0; right: auto; bottom: 19px; width: 50%; z-index: 1; }
+.rig { position: absolute; left: 0; right: auto; bottom: 19px; width: 22%; z-index: 1; }
 .route-air .rig { bottom: 22px; }
 .rig svg { width: 100%; height: auto; overflow: visible; fill: none; stroke: var(--ink); stroke-width: 1.25; stroke-linejoin: round; stroke-linecap: round; }
 .rig svg * { vector-effect: non-scaling-stroke; }
