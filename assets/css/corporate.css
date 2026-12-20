@@ -157,7 +157,7 @@ input:focus, select:focus, textarea:focus { outline: 3px solid var(--orange); ou
 .process p { color: var(--mist); font-size: .95rem; }
 
 /* Network / coverage */
-.roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.roadmap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 .roadmap > div { padding: 32px; background: var(--sand); border-top: 3px solid var(--line); }
 .roadmap > div:first-child { background: var(--ink); color: var(--white); border-color: var(--orange); }
 .roadmap > div:nth-child(2) { border-color: var(--orange); }
@@ -272,7 +272,8 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   .route { height: 100px; }
   .process { row-gap: 48px; }
   .quote-grid, .faq-grid { gap: 48px; }
-  .contact-list, .roadmap { grid-template-columns: 1fr; }
+  .contact-list { grid-template-columns: 1fr; }
+  .roadmap { grid-template-columns: repeat(2, 1fr); }
   .contact-list li, .contact-list li + li { padding: 24px 0; border-left: 0; }
   .contact-list li + li { border-top: 1px solid var(--line-dark); }
 }
@@ -292,7 +293,7 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   .network text { font-size: 21px; }
   .network text.small { font-size: 18px; }
   .actions .btn, .office .btn { width: 100%; }
-  .services, .process, .commit, .row, .foot { grid-template-columns: 1fr; }
+  .services, .process, .commit, .row, .foot, .roadmap { grid-template-columns: 1fr; }
   .row { gap: 0; }
   .commit li, .commit li + li { padding: 28px 0; border-left: 0; border-bottom: 1px solid var(--line); }
   .service { padding: 32px 24px 20px; }
@@ -333,7 +334,6 @@ details p { padding: 0 48px 24px 0; color: var(--slate); }
   .modes { border-top-color: var(--line); }
   .roadmap > div:not(:first-child) { background: #111e2d; }
   .roadmap > div:first-child { background: #07192f; color: #fff; }
-  .summary::before, summary::after { background: #dbe4ef; }
   summary::before, summary::after { background: #dbe4ef; }
   input, select, textarea { color: #edf2f8; background-color: #16263a; border-color: #53667c; }
   select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%23D8E2EE' stroke-width='1.8'/%3E%3C/svg%3E"); }
