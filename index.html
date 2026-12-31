@@ -10,6 +10,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/css/style.css" />
+<style>
+/* clearcargo.ae service marquee */
+.service-marquee{background:#0B2545;color:#fff;overflow:hidden;padding:14px 0;border-top:3px solid #F28C28;border-bottom:3px solid #F28C28}
+.service-marquee-track{display:flex;gap:0;width:max-content;animation:service-marquee-scroll 28s linear infinite}
+.service-marquee:hover .service-marquee-track,.service-marquee:focus-within .service-marquee-track{animation-play-state:paused}
+.service-marquee-group{display:flex;align-items:center;flex-shrink:0}
+.service-marquee-item{font-family:Poppins,system-ui,sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.95rem;white-space:nowrap;padding:0 1.25rem}
+.service-marquee-dot{color:#F28C28;font-weight:700}
+@keyframes service-marquee-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.service-marquee-track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}}
+</style>
 </head>
 <body>
 
@@ -84,6 +95,15 @@
       <p class="hero-disclaimer">Timing depends on origin, cargo type, documentation, permits and inspection status. Eligible shipments are timed from pickup at the supplier's warehouse — speak with our team to confirm the promised time for your specific shipment.</p>
     </div>
   </section>
+
+
+  <!-- ===================== SERVICE MARQUEE ===================== -->
+  <div class="service-marquee" aria-label="Services: JAFZA, DAFZA, DWC, sea freight, air freight, land freight and customs clearance">
+    <div class="service-marquee-track">
+      <div class="service-marquee-group"><span class="service-marquee-item">JAFZA</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">DAFZA</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">DWC</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Sea Freight</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Air Freight</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Land Freight</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Customs Clearance</span><span class="service-marquee-dot" aria-hidden="true">•</span></div>
+      <div class="service-marquee-group" aria-hidden="true"><span class="service-marquee-item">JAFZA</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">DAFZA</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">DWC</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Sea Freight</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Air Freight</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Land Freight</span><span class="service-marquee-dot" aria-hidden="true">•</span><span class="service-marquee-item">Customs Clearance</span><span class="service-marquee-dot" aria-hidden="true">•</span></div>
+    </div>
+  </div>
 
   <!-- ===================== STAT STRIP ===================== -->
   <div class="stat-strip">
